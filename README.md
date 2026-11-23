@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f172a,50:0ea5e9,100:f59e0b&text=Kensuke&fontColor=ffffff&fontSize=58&fontAlignY=37&desc=AI-assisted%20product%20builder%20%7C%20Tokyo%20%2F%20INIAD&descSize=18&descAlignY=58" width="100%" alt="Kensuke — AI-assisted product builder in Tokyo" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f172a,50:0ea5e9,100:f59e0b&text=Kensuke&fontColor=ffffff&fontSize=58&fontAlignY=37&desc=Product%20builder%20%7C%20Tokyo%20%2F%20INIAD&descSize=18&descAlignY=58" width="100%" alt="Kensuke — product builder in Tokyo" />
 
-<h3>Turning small ideas and repetitive work into useful software.</h3>
+<h3>The problem in front of me comes before the technology.</h3>
 
 <p><code>Python</code> · <code>TypeScript</code> · <code>Swift</code></p>
 
@@ -10,7 +10,9 @@
 
 ## About
 
-I'm Kensuke, an INIAD student in Tokyo. I build small products and automations, using AI to move quickly while owning the architecture, implementation, and final review.
+I'm Kensuke, an INIAD student in Tokyo. I turn small ideas and repetitive work into useful software.
+
+What I care about is solving the problem in front of me, not adopting technology for its own sake. I start by sorting out what's actually getting in the way, then build what that problem needs.
 
 - Build focused tools around real workflow problems
 - Prototype early, test quickly, and keep the feedback loop short
@@ -19,19 +21,15 @@ I'm Kensuke, an INIAD student in Tokyo. I build small products and automations, 
 <details>
 <summary>日本語</summary>
 
-東洋大学 INIAD に通う Kensuke です。Python / TypeScript を中心に、AIを活用しながら、業務の手間を減らすツールや小さなプロダクトを作っています。
+東洋大学 INIAD に通う Kensuke です。Python / TypeScript を中心に、業務の手間を減らすツールや小さなプロダクトを作っています。
+
+大切にしているのは、技術を導入することよりも、目の前の課題を解くことです。まず何に困っているのかを整理し、その課題に必要なものを作ります。
 
 </details>
 
-## Small AI Tools
+## Small Tools
 
-10 browser-based tools for routine office work. No signup or API key required.
-
-[Meeting notes → tasks](https://ai-meeting-tasker.vercel.app) ·
-[Daily reports](https://ai-daily-report-maker.vercel.app) ·
-[Sales memos](https://ai-sales-memo-organizer.vercel.app) ·
-[Prompt builder](https://ai-work-prompt-builder.vercel.app) ·
-[Browse all](https://github.com/Kensuke-sam?tab=repositories&q=ai-)
+10 browser-based tools for routine office work, such as [meeting notes → tasks](https://ai-meeting-tasker.vercel.app) and [daily reports](https://ai-daily-report-maker.vercel.app). No signup or API key required. [Browse all](https://github.com/Kensuke-sam?tab=repositories&q=ai-)
 
 ## GitHub Activity
 
@@ -53,8 +51,7 @@ I'm Kensuke, an INIAD student in Tokyo. I build small products and automations, 
 
 ## Toolbox
 
-**Core:** Python · TypeScript · Swift · Next.js · Git · GitHub Actions<br>
-**AI workflow:** Claude Code · Codex · ChatGPT · Gemini
+**Core:** Python · TypeScript · Swift · Next.js · Git · GitHub Actions
 
 <div align="center">
 
