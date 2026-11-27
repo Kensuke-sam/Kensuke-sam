@@ -31,16 +31,6 @@ What I care about is solving the problem in front of me, not adopting technology
 
 10 browser-based tools for routine office work, such as [meeting notes → tasks](https://ai-meeting-tasker.vercel.app) and [daily reports](https://ai-daily-report-maker.vercel.app). No signup or API key required. [Browse all](https://github.com/Kensuke-sam?tab=repositories&q=ai-)
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="./assets/stats.svg?v=20260831-activity" width="100%" alt="Kensuke's GitHub activity for the current year" />
-
-</div>
-
-<sub>Updated weekly by GitHub Actions.</sub>
-
 ## Recently Used Languages
 
 <div align="center">

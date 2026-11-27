@@ -20,11 +20,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate stats SVG
-        env:
-          GITHUB_TOKEN: ${{ secrets.READ_TOKEN }}
-        run: python scripts/generate_stats.py
-
       - name: Generate top languages SVG
         env:
           GITHUB_TOKEN: ${{ secrets.READ_TOKEN }}
