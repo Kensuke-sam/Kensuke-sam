@@ -27,12 +27,6 @@ What I care about is solving the problem in front of me, not adopting technology
 
 </details>
 
-## Small Tools
-
-10 browser-based tools for routine office work. No signup or API key required.
-
-[Meeting notes → tasks](https://ai-meeting-tasker.vercel.app) · [Daily report maker](https://ai-daily-report-maker.vercel.app) · [Interview notes → next actions](https://ai-interview-next-action.vercel.app) · [Form responses → spreadsheet](https://ai-form-sheet-cleaner.vercel.app) · [Sales memo organizer](https://ai-sales-memo-organizer.vercel.app) · [FAQ maker](https://ai-faq-maker.vercel.app) · [Slack message polisher](https://ai-slack-polisher.vercel.app) · [Job posting formatter](https://ai-job-posting-formatter.vercel.app) · [PR review comment formatter](https://ai-pr-review-helper.vercel.app) · [Work prompt templates](https://ai-work-prompt-builder.vercel.app)
-
 ## Recently Used Languages
 
 <div align="center">
