@@ -32,7 +32,7 @@ OUT_PATH = Path(__file__).resolve().parent.parent / "assets" / "top-langs.svg"
 
 LANG_COLORS = {
     "Python": "#3572A5",
-    "TypeScript": "#3178c6",
+    "TypeScript": "#2dd4bf",
     "JavaScript": "#f1e05a",
     "Swift": "#F05138",
     "Rust": "#dea584",
